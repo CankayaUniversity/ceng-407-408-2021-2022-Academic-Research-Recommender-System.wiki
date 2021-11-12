@@ -119,7 +119,9 @@ recommended till they have Because new users with few ratings on any papers have
 history, the algorithm will not be able to discover a neighborhood until they have enough 
 ratings.
 
-![CF/CBF image](https://www.hizliresim.com/9i1kgiy)
+![CF/CBF image](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/cf_cbf_image.PNG)
+
+_Figure 1: Collaborative Filtering and Content-Based Filtering_ [15]
 
 
 ## **2.3 Graph-Based Method (GB)** 
