@@ -8,4 +8,4 @@ Dr. Öğr. Üyesi Uğur SOPAOĞLU
 * [Ceren AKKUŞ](https://github.com/CeRN-00)
 ## Contents
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/wiki/Literature-Review)
-*Project Work Plan
+* [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/wiki/Project-Work-Plan)
