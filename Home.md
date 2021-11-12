@@ -7,3 +7,5 @@ Dr. Öğr. Üyesi Uğur SOPAOĞLU
 * [Berkan Taha ÖZDEMİR](https://github.com/btozd)
 * [Ceren AKKUŞ](https://github.com/CeRN-00)
 ## Contents
+*Literature Review
+*Project Work Plan
