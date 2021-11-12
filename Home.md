@@ -5,5 +5,5 @@ Dr. Öğr. Üyesi Uğur SOPAOĞLU
 * [Anıl Mithatcan AKBAŞ](https://github.com/cengAma)
 * [Başak ÇAVUŞDAĞ](https://github.com/bskkc)
 * [Berkan Taha ÖZDEMİR](https://github.com/btozd)
-* Ceren AKKUŞ
+* [Ceren AKKUŞ](https://github.com/CeRN-00)
 ## Contents
