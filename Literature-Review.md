@@ -1,4 +1,4 @@
-## Abstract
+# Abstract
 Recommender systems are now being used in many areas around the world. 
 Recommender systems appears in every field, from movie, music recommendation to paper 
 recommendation. The number of papers published is increasing day by day and it is increasingly 
@@ -12,7 +12,7 @@ to find the best methodologies to create well-functioning recommendation platfor
 academic research. 
 Keywords: recommender system, paper recommendation, recommendation algorithms
 
-## 1.INTRODUCTION
+# 1.INTRODUCTION
 Nowadays, recommender systems are commonly utilized in ecommerce for the 
 purpose of targeted advertising. They propose items that each user is likely to enjoy based on 
 their profile, prior purchase history, and online activities. Amazon.com, for example, suggests 
@@ -24,7 +24,7 @@ also arises, making it difficult for users to be sure of the accuracy of the inf
 academic research, recommender systems can provide researchers with accurate and relevant 
 papers in no time.
 
-## 2.PAPER RECOMMENDATION METHODS 
+# 2.PAPER RECOMMENDATION METHODS 
 The recommendation techniques can be divided into four main categories.
 
 ## 2.1 Content-Based Filtering (CBF) 
@@ -43,7 +43,7 @@ the papers. [1]
 Item Representation, Profile Learning, and Recommendation Generation are the three 
 important processes of CBF.
 
-tem Representation: To comprehend how items differ from one another, special attributes are 
+Item Representation: To comprehend how items differ from one another, special attributes are 
 required. These attributes are examined in two categories: Structured attribute and Unstructured 
 attribute. Structured and Unstructured attribute difference is the value of attribute. For the 
 structured attribute, the value of attribute is limited and specific but for the unstructured 
@@ -230,7 +230,7 @@ All these issues with static datasets also have an impact on ever-expanding data
 An approach is created, and it’s called incremental dataset. There are studies developed for this 
 problem, such as the EIHI algorithm and the EIHI-based technique.
 
-Incremental Dataset 
+## Incremental Dataset 
 The Efficient Incremental High-Utility Itemset Mining method (EIHI), which is 
 designed to operate with dynamic datasets, was utilized. The EIHI algorithm is used in this 
 proposed solution because it is compatible with dynamic datasets. The tree-based algorithm 
@@ -286,7 +286,7 @@ for generating HURs must be restarted. When updates (increments) are applied to 
 the graph that they created shows that the EIHI-based technique is always faster than the Twophase based approach. As a result, their suggested method can work efficiently even with 
 dynamic datasets. [40]
 
-## 3.CONCLUSION
+# 3.CONCLUSION
 Today, recommendation systems have an important place in obtaining information 
 over the internet. There are four groups for paper recommender systems: content-based 
 filtering, collaborative filtering, graph-based method and hybrid method. If the hybrid 
