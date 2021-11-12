@@ -9,7 +9,8 @@ to what they are reading. It is a software tool and approaches that filter tailo
 based on the user's preferences from a big volume of data to give suggestions based on the 
 customer's taste in order to discover new relevant things for them. This literature review aims 
 to find the best methodologies to create well-functioning recommendation platform for 
-academic research. 
+academic research.
+ 
 Keywords: recommender system, paper recommendation, recommendation algorithms
 
 # Öz
