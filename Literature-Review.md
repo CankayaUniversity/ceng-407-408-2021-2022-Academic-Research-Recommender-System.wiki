@@ -13,7 +13,7 @@ academic research.
  
 Keywords: recommender system, paper recommendation, recommendation algorithms
 
-# **Öz**
+# **ÖZ**
 Öneri sistemleri artık dünya çapında birçok alanda kullanılmaktadır. Tavsiye sistemleri filmden müzik tavsiyesine, kağıt tavsiyesine kadar her alanda karşımıza çıkıyor. Yayınlanan makalelerin sayısı her geçen gün artmakta ve araştırmacıların aradıkları şeye uygun güvenilir kaynaklar bulması giderek zorlaşmaktadır. Araştırmacılar doğru makaleyi aramak için çok fazla zaman harcıyorlar. Akademik araştırma öneri sisteminin amacı, zaman kazanmak ve okudukları ile ilgili makaleleri onlara tanıtmaktır. Kullanıcının tercihlerine göre uyarlanmış bilgileri büyük hacimli verilerden filtreleyerek, müşterinin zevkine göre önerilerde bulunmak ve onlar için yeni alakalı şeyler keşfetmek için kullanılan bir yazılım aracı ve yaklaşımlardır. Bu literatür taraması, akademik araştırmalar için iyi işleyen bir öneri platformu oluşturmak için en iyi metodolojileri bulmayı amaçlamaktadır.
 
 Anahtar Kelimeler: öneri sistemi, makale önerisi, öneri algoritmaları
