@@ -12,6 +12,11 @@ to find the best methodologies to create well-functioning recommendation platfor
 academic research. 
 Keywords: recommender system, paper recommendation, recommendation algorithms
 
+# Öz
+Öneri sistemleri artık dünya çapında birçok alanda kullanılmaktadır. Tavsiye sistemleri filmden müzik tavsiyesine, kağıt tavsiyesine kadar her alanda karşımıza çıkıyor. Yayınlanan makalelerin sayısı her geçen gün artmakta ve araştırmacıların aradıkları şeye uygun güvenilir kaynaklar bulması giderek zorlaşmaktadır. Araştırmacılar doğru makaleyi aramak için çok fazla zaman harcıyorlar. Akademik araştırma öneri sisteminin amacı, zaman kazanmak ve okudukları ile ilgili makaleleri onlara tanıtmaktır. Kullanıcının tercihlerine göre uyarlanmış bilgileri büyük hacimli verilerden filtreleyerek, müşterinin zevkine göre önerilerde bulunmak ve onlar için yeni alakalı şeyler keşfetmek için kullanılan bir yazılım aracı ve yaklaşımlardır. Bu literatür taraması, akademik araştırmalar için iyi işleyen bir öneri platformu oluşturmak için en iyi metodolojileri bulmayı amaçlamaktadır.
+
+Anahtar Kelimeler: öneri sistemi, makale önerisi, öneri algoritmaları
+
 # 1.INTRODUCTION
 Nowadays, recommender systems are commonly utilized in ecommerce for the 
 purpose of targeted advertising. They propose items that each user is likely to enjoy based on 
@@ -43,7 +48,7 @@ the papers. [1]
 Item Representation, Profile Learning, and Recommendation Generation are the three 
 important processes of CBF.
 
-Item Representation: To comprehend how items differ from one another, special attributes are 
+* Item Representation: To comprehend how items differ from one another, special attributes are 
 required. These attributes are examined in two categories: Structured attribute and Unstructured 
 attribute. Structured and Unstructured attribute difference is the value of attribute. For the 
 structured attribute, the value of attribute is limited and specific but for the unstructured 
@@ -54,7 +59,6 @@ text mining. DF returns a statistical result based on how often a keyword occurs
 method is a useful way to present similar papers to the user. Also, there is a method which is 
 for create a description of the content of the papers. This method is Key phrase (typically 
 constituted by one to three words) Extraction Model. If the paper has not the keyword session, 
-4
 analysis system finds the most appropriate words from the paper. The key phrase list is a list 
 that helps to understand the main idea, subject of the paper. In contrast to CBF, keyword-based 
 search only focuses on the searched word and doesn’t care about the user’s other interests. Also, 
@@ -63,7 +67,7 @@ results. That’s why it’s important to personalize recommendation results. Fo
 researcher’s interests change, recommendations are formed accordingly. Consequently, the 
 importance of a profile cannot be overstated. [2][3][4]
 
-Profile Learning: CBF recommender system builds a profile according to the interests and 
+* Profile Learning: CBF recommender system builds a profile according to the interests and 
 tastes of the researcher. So, it can determine whether this profile likes the new recommendation 
 or not. Building user profiles may be done in a variety of ways. For example, the LDA method 
 is used to create a profile based on the researcher's previous publications. The researcher profile 
@@ -81,7 +85,7 @@ description and solution description. In addition, there is another form to repr
 Docear arranges users' data in a tree before creating a user model from the user's mind map 
 collection. [4][5][6][7][8]
 
-Recommendation Generation: To display the most relevant papers to researchers, user 
+* Recommendation Generation: To display the most relevant papers to researchers, user 
 profiles and representations of candidate papers have been constructed. A user profile is also 
 builds for these random results. There are two recommendation lists: related papers and 
 unrelated papers. The result list is sorted by the similarity of the user profile and the candidate 
@@ -103,7 +107,6 @@ uses neighborhood. Compared to the Content-Based Filtering method, CF has some a
 evaluated based on user ratings, regardless of recommended paper content. Also, since only
 cross-user similarity is considered, recommendations may be independent of the user’s current 
 research. CF mainly contains the two categories of methods: User-based approach: Users are 
-5
 the main subject of the system. Similar users are found, and recommendations are made 
 according to their common interests. Item-based approach: Relationships between papers are 
 the main subject of the system. Recommendations are made according to the ratings made by 
@@ -130,7 +133,6 @@ The progress of recommending based of GB recommender systems follow two
 processes which are Graph Construction and Recommendation Generation.
 Graph Constructing uses digital information mostly nowadays because most 
 researchers choose to publish and read papers for sharing precious data, with that data graphs 
-6
 can be made. Matrices can be made with knowledge of a researcher and his interest in a paper, 
 with that confirmation papers’ coauthors if there are any might publish similar papers with that
 probability accuracy of recommendation can be increased. [16][17]
@@ -184,40 +186,40 @@ its users’ interest, and the GB uses citations to find similar papers form the
 citation network can be used to show most related papers from digital datasets. [33]
 
 ## Comparisons of Common Techniques
-CB Filtering has advantages such as: Every paper is individually handled for similarity; results
+* CB Filtering has advantages such as: Every paper is individually handled for similarity; results
 are based on users’ personal preferences.
 Disadvantages: Word relevance quality is uncertain, new users cause problems.
-CF has advantages such as: Results might be from by coincidence, quality is assured.
+* CF has advantages such as: Results might be from by coincidence, quality is assured.
 Disadvantages: Cold start problem, sparsity problem.
-GB has advantages such as: Uses different sources.
+* GB has advantages such as: Uses different sources.
 Disadvantages: Doesn’t use papers’ content or users’ interests.
 
 ## Open Issues and Challenges
 
-Cold Start
+* Cold Start
 When a newly introduced paper or a user pops up in the algorithm, it can cause issues.
 New user means no back story to compliment the accuracy of algorithm. New papers disappear
 among popular ones. CB filtering analyses the papers’ content so that solves the issue. [35]
-Sparsity
+* Sparsity
 It's a common misconception to assume users and the papers are in the same amount 
 or the users are more than papers. The truth in the situation is that papers are a lot more than 
 users and not every paper is rated for users by users. CF method takes a toll with sparsity, not 
 enough sparsity, and similarity among users. [36]
-Scalability
+* Scalability
 Scalability is for a system to work efficiently in an environment. CBF and CF uses 
 static datasets, but datasets grow each moment so it's an issue. EIHI is a newly developed 
 algorithm and its efficient with dynamic datasets. [32][37]
-8
-Privacy
+
+* Privacy
 Datasets require users’ data and that involves personal information as well. That 
 causes privacy concerned issues, so algorithms need to be developed without invading 
 someone’s privacy. [5][37][38]
-Serendipity
+* Serendipity
 This helps users to find papers with their interests such as younger researchers need 
 to know more about their profession so meanwhile senior researchers need newer data. CF 
 offers serendipity because it doesn’t consider the contents but the neighbors while offering
 papers. [7]
-Unified Scholarly Data Standard
+* Unified Scholarly Data Standard
  There are different sources of academic data. Most of them have their own 
 characters and causes issues. Few of them can be listed as Web of Science, Google Scholar, 
 Digital Bibliography & Library Project. Microsoft contributes to this scholarly data with 
@@ -226,6 +228,7 @@ are different from each other; American Physical Society shows relationship list
 among research papers meanwhile Digital Bibliography & Library Project does not. These 
 variations of data types concern recommender systems and it’s a huge issue not having a widely 
 accepted standard.
+
 All these issues with static datasets also have an impact on ever-expanding datasets. 
 An approach is created, and it’s called incremental dataset. There are studies developed for this 
 problem, such as the EIHI algorithm and the EIHI-based technique.
@@ -245,7 +248,7 @@ the overall recommendation process in two steps. 1) To select the publications t
 for the researcher's interest. 2) Suggest to researchers with extremely useful articles. They used 
 EIHI to extract HURs to keep it running efficiently even as the amount of research publications 
 in the repository increased (as EIHI can handle dynamic datasets). [40]
-9
+
 The proposed approach works as a two-stage method:
 Stage I. Finding papers that are relevant to the user based on their contents: [40]
 The dataset is partitioned into 'k' clusters using the PLSA algorithm based on the word 
@@ -308,108 +311,147 @@ about the result obtained after the study on these.
 # REFERENCES
 [1] Bai, X., Wang, M., Lee, I., Yang, Z., Kong, X., & Xia, F. (2019). Scientific paper 
 recommendation: A survey. Ieee Access, 7, 9324-9339.
+
 [2] P. Jomsri, S. Sanguansintukul, and W. Choochaiwattana, ‘‘A framework for tag-based 
 research paper recommender system: An ir approach,’’ in Proc. IEEE 24th Int. Conf. Adv. Inf. 
 Netw. Appl. Workshops (WAINA), 2010, pp. 103–108.
+
 [3] C. Caragea, F. A. Bulgarov, A. Godea, and S. D. Gollapalli, ‘‘Citationenhanced keyphrase 
 extraction from research papers: A supervised approach,’’ in Proc. Conf. Empirical Methods 
 Natural Lang. Process., 2014, pp. 1435–1446.
+
 [4] Y. Jiang, A. Jia, Y. Feng, and D. Zhao, ‘‘Recommending academic papers via users’ reading 
 purposes,’’ in Proc. 6th ACM Conf. Recommender Syst., 2012, pp. 241–244.
+
 [5] T. Chen, W.-L. Han, H.-D. Wang, Y.-X. Zhou, B. Xu, and B.-Y. Zang, ‘‘Content 
 recommendation system based on private dynamic user profile,’’ in Proc. IEEE Int. Conf. 
 Mach. Learn., vol. 4, Aug. 2007, pp. 2112–2118
+
 [6] K. Sugiyama and M.-Y. Kan, ‘‘Scholarly paper recommendation via user’s recent research 
 interests,’’ in Proc. 10th ACM Annu. Joint Conf. Digit. Libraries, 2010, pp. 29–38.
+
 [7] K. Sugiyama and M.-Y. Kan, ‘‘Serendipitous recommendation for scholarly papers 
 considering relations among researchers,’’ in Proc. 11th Annu. Int. ACM/IEEE Joint Conf. 
 Digit. Libraries, 2011, pp. 307–310.
+
 [8] J. Beel, S. Langer, M. Genzmehr, and A. Nürnberger, ‘‘Introducing Docear’s research paper 
 recommender system,’’ in Proc. 13th ACM/IEEE-CS Joint Conf. Digit. Libraries, 2013, pp. 
 459–460.
+
 [9] M. Balabanović and Y. Shoham, ‘‘Fab: Content-based, collaborative recommendation,’’ 
 Commun. ACM, vol. 40, no. 3, pp. 66–72, 1997.
+
 [10] J. Ben Schafer, D. Frankowski, J. Herlocker, and S. Sen, ‘‘Collaborative filtering 
 recommender systems,’’ in The Adaptive Web. Berlin, Germany: Springer, 2007, pp. 291–324.
+
 [11] M. Kohar and C. Rana, ‘‘Survey paper on recommendation system,’’ Int. J. Comput. Sci. 
 Inf. Technol., vol. 3, no. 2, pp. 3460–3462, 2012
+
 [12] L. Xu, C. Jiang, Y. Chen, Y. Ren, and K. J. R. Liu, ‘‘User participation in collaborative 
 filtering-based recommendation systems: A game theoretic approach,’’ IEEE Trans. Cybern., 
 vol. 6, no. 1, pp. 1–14, Feb. 2018, doi: 10.1109/TCYB.2018.2800731.
+
 [13] J. Beel, B. Gipp, S. Langer, and L. Breitinger, ‘‘Research-paper recommender systems: A 
 literature survey,’’ Int. J. Digit. Libraries, vol. 17, no. 4, pp. 305–338, 2016.
+
 [14] D. Valcarce, J. Parapar, and Á. Barreiro, ‘‘Item-based relevance modelling of 
 recommendations for getting rid of long tail products,’’ Knowl.-Based Syst., vol. 103, no. 1, 
 pp. 41–51, 2016.
-12
+
+
 [15] M. Arora (2020, Mar 29), “Collaborative based Recommendation system Using SVD,” 
 Retrieved from Medium: https://medium.com/analytics-vidhya/collaborative-basedrecommendation-system-using-svd-9adc5b6b3b8
+
 [16] F. Xia, H. Liu, I. Lee, and L. Cao, ‘‘Scientific article recommendation: Exploiting common 
 author relations and historical preferences,’’ IEEE Trans. Big Data, vol. 2, no. 2, pp. 101–112, 
 Jun. 2016.
+
 [17] H. Liu, Z. Yang, I. Lee, Z. Xu, S. Yu, and F. Xia, ‘‘CAR: Incorporating filtered citation
 relations for scientific article recommendation,’’ in Proc. IEEE Int. Conf. Smart 
 City/SocialCom/SustainCom (SmartCity), Dec. 2015, pp. 513–518
+
 [18] G. Tian and L. Jing, ‘‘Recommending scientific articles using birelational graph-based 
 iterative rwr,’’ in Proc. 7th ACM Conf. Recommender Syst., 2013, pp. 399–402.
+
 [19] H. Liu, X. Kong, X. Bai, W. Wang, T. M. Bekele, and F. Xia, ‘‘Contextbased collaborative 
 filtering for citation recommendation,’’ IEEE Access, vol. 3, pp. 1695–1703, 2015.
+
 [20] L. Steinert, I.-A. Chounta, and H. U. Hoppe, ‘‘Where to begin? Using network analytics 
 for the recommendation of scientific papers,’’ in Proc. CYTED-RITOS Int. Workshop 
 Groupware. Cham, Switzerland: Springer, 2015, pp. 124–139.
+
 [21] Q. Wang, W. Li, X. Zhang, and S. Lu, ‘‘Academic paper recommendation based on 
 community detection in citation-collaboration networks,’’ in Proc. Asia–Pacific Web Conf. 
 Cham, Switzerland: Springer, 2016, pp. 124–136.
+
 [22] F. Fouss, A. Pirotte, J.-M. Renders, and M. Saerens, ‘‘Random-walk computation of 
 similarities between nodes of a graph with application to collaborative recommendation,’’ IEEE 
 Trans. Knowl. Data Eng., vol. 19, no. 3, pp. 355–369, Mar. 2007.
+
 [23] Z. Xu, H. Jiang, X. Kong, J. Kang, W. Wang, and F. Xia, ‘‘Cross-domain item 
 recommendation based on user similarity,’’ Comput. Sci. Inf. Syst., vol. 13, no. 2, pp. 359–373, 
 2016.
+
 [24] M. Gori and A. Pucci, ‘‘Research paper recommender systems: A random-walk based 
 approach,’’ in Proc. IEEE/WIC/ACM Int. Conf. Web Intell., Dec. 2006, pp. 778–781.
+
 [25] A. Tsolakidis, E. Triperina, C. Sgouropoulou, and N. Christidis, ‘‘Research publication 
 recommendation system based on a hybrid approach,’’ in Proc. ACM 20th Pan-Hellenic Conf. 
 Inform., 2016, pp. 78–83.
+
 [26] J. Sun, J. Ma, Z. Liu, and Y. Miao, ‘‘Leveraging content and connections for scientific 
 article recommendation in social computing contexts,’’ Comput. J., vol. 57, no. 9, pp. 1331–
 1342, 2014
+
 [27] P. Winoto, T. Y. Tang, and G. I. McCalla, ‘‘Contexts in a paper recommendation system 
 with collaborative filtering,’’ Int. Rev. Res. Open Distrib. Learn., vol. 13, no. 5, pp. 56–75, 
 2012
+
 [28] K. Sugiyama and M.-Y. Kan, ‘‘Exploiting potential citation papers in scholarly paper 
 recommendation,’’ in Proc. 13th ACM/IEEE-CS Joint Conf. Digit. Libraries, 2013, pp. 153–
 162.
-13
+
 [29] J. L. Herlocker, J. A. Konstan, A. Borchers, and J. Riedl, ‘‘An algorithmic framework for 
 performing collaborative filtering,’’ in Proc. ACM 22nd Annu. Int. ACM SIGIR Conf. Res. 
 Develop. Inf. Retr., 1999, pp. 230–237.
+
 [30] B. A. Hammou, A. A. Lahcen, and S. Mouline, ‘‘APRA: An approximate parallel 
 recommendation algorithm for big data,’’ Knowl.-Based Syst., vol. 157, no. 1, pp. 10–19, 2018
+
 [31] C. Wang and D. M. Blei, ‘‘Collaborative topic modeling for recommending scientific 
 articles,’’ in Proc. ACM SIGKDD Int. Conf. Knowl. Discovery Data Mining, 2011, pp. 448–
 456.
+
 [32] M. Dhanda and V. Verma, ‘‘Recommender system for academic literature with 
 incremental dataset,’’ Procedia Comput. Sci., vol. 89, no. 89, pp. 483–491, 2016.
+
 [33] J. Beel, A. Aizawa, C. Breitinger, and B. Gipp, ‘‘Mr. DLib: Recommendations-as-aservice (RaaS) for academia,’’ in Proc. ACM/IEEE Joint Conf. Digit. Libraries (JCDL), Jun. 
 2017, pp. 1–2.
+
 [34] Fournier-Viger and Philippe, Efficient Incremental High Utility Itemset Mining, In 
 Proceedings of the ASE BigData & SocialInformatics, pp. 53, (2015).
+
 [35] A. I. Schein, A. Popescul, L. H. Ungar, and D. M. Pennock, ‘‘Methods and metrics for 
 cold-start recommendations,’’ in Proc. 25th Annu. Int. ACM SIGIR Conf. Res. Develop. Inf. 
 Retr., 2002, pp. 253–260.
+
 [36] X. Luo et al., ‘‘An efficient second-order approach to factorize sparse matrices in 
 recommender systems,’’ IEEE Trans. Ind. Informat., vol. 11, no. 4, pp. 946–956, Aug. 2015.
+
 [37] B. Kumar and N. Sharma, ‘‘Approaches, issues and challenges in recommender systems: 
 A systematic review,’’ Indian J. Sci. Technol., vol. 9, no. 47, pp. 1–12, 2016.
+
 [38] S. Lam, D. Frankowski, and J. Riedl, ‘‘Do you trust your recommendations? An 
 exploration of security and privacy issues in recommender systems,’’ in Emerging Trends in 
 Information and Communication Security. Berlin, Germany: Springer, 2006, pp. 14–29.
+
 [39] Ricci, Francesco, Lior Rokach and Bracha Shapira, Recommender Systems: Introduction 
 and Challenges, In Introduction to Recommender Systems Handbook, Springer US, pp. 1–35, 
 (2011).
+
 [40] Dhanda, M., & Verma, V. (2016). Recommender system for academic literature with 
 incremental dataset. Procedia Computer Science, 89, 483-491.
+
 [41] Sugiyama, Kazunari and Min-Yen Kan, Scholarly Paper Recommendation Via user’s 
 Recent Research Interests, In Proceedings of the 10th Annual Joint Conference on Digital 
 Libraries, pp. 29–38, (2010).
