@@ -485,7 +485,7 @@ System requires email confirmation when registering.
 |**Exceptions:**| - |
 |**Priority:**| High|
 |**Frequency of Use:**| Every time a user wants to edit profile.|
-|**Assumptions:**| -|
+|**Assumptions:**| User must be registered to the system. <br> User must login to the system with the right password.|
 
 ###### _Table 4: EditProfile_
 
@@ -504,7 +504,7 @@ System requires email confirmation when registering.
 |**Exceptions:**| - |
 |**Priority:**| Medium |
 |**Frequency of Use:**| Every time a user wants to vote a paper.|
-|**Assumptions:**| -|
+|**Assumptions:**|User must be registered to the system. <br> User must login to the system with the right password.|
 
 ###### _Table 5: VoteThePapers_
 
@@ -523,7 +523,7 @@ System requires email confirmation when registering.
 |**Exceptions:**| - |
 |**Priority:**| Medium |
 |**Frequency of Use:**| Every time a user wants to add paper the favorites.|
-|**Assumptions:**| -|
+|**Assumptions:**| User must be registered to the system. <br> User must login to the system with the right password. |
 
 ###### _Table 6: AddTheFavorites_
 
@@ -564,3 +564,98 @@ System requires email confirmation when registering.
 |**Assumptions:**| -|
 
 ###### _Table 8: ShowTheCode_
+
+<br>
+
+|Use-case ID:| UC-008 |
+|------------|--------|
+|**Use-case Name:**| View PDF |
+|**Actors:**| Non-member, Member |
+|**Description:**| Users can see the PDF. |
+|**Trigger:**| User clicks “View PDF” button.|
+|**Preconditions:**| - |
+|**Post Conditions:**| User will be redirected to the PDF.|
+|**Normal Flow:**| 1. User clicks “View PDF” button. <br> 2. The system redirects the user to the PDF.|
+|**Alternative Flow:**| - |
+|**Exceptions:**| If the PDF is deleted or there is a problem with the redirect, the system warns the user.|
+|**Priority:**| High |
+|**Frequency of Use:**|Every time a user wants to see the PDF.|
+|**Assumptions:**| -|
+
+###### _Table 9: ViewPDF_
+
+<br>
+
+|Use-case ID:| UC-009 |
+|------------|--------|
+|**Use-case Name:**| Receive E-Mail |
+|**Actors:**| Member |
+|**Description:**| Members can receive e-mails about current and interesting papers. |
+|**Trigger:**| User turns on the option to receive email.|
+|**Preconditions:**| User must be registered to the system. |
+|**Post Conditions:**| User starts receiving e-mail.|
+|**Normal Flow:**| 1. User turns on the option to receive email. <br> 2. User applies filters.|
+|**Alternative Flow:**| 1. User turns on the option to receive email. <br> 2. User can see papers that match the default filters. |
+|**Exceptions:**| - |
+|**Priority:**| High |
+|**Frequency of Use:**|Every time a user wants to receive e-mail and there is an paper or current paper that matches the user’s interest.|
+|**Assumptions:**| -|
+
+###### _Table 10: ReceiveEmail_
+
+<br>
+
+|Use-case ID:| UC-010 |
+|------------|--------|
+|**Use-case Name:**| Set the Similarity Rate |
+|**Actors:**| Member |
+|**Description:**| Member can set the similarity rate for recommendation. |
+|**Trigger:**| User sets the similarity rate on the Profile page.|
+|**Preconditions:**| User must have already logged in. |
+|**Post Conditions:**| Papers are shown by filtering.|
+|**Normal Flow:**| 1. User clicks “Profile” button. <br> 2. User sets the similarity rate. <br> 3. User can see papers that match her/his filters.|
+|**Alternative Flow:**| User can see papers that match the default filters.|
+|**Exceptions:**| - |
+|**Priority:**| High |
+|**Frequency of Use:**|Every time a user wants to set the similarity rate.|
+|**Assumptions:**| User must be registered to the system. <br> User must login to the system with the right password.|
+
+###### _Table 11: SetTheSimilarityRate_
+
+<br>
+
+|Use-case ID:| UC-011 |
+|------------|--------|
+|**Use-case Name:**| Set the Number of Papers |
+|**Actors:**| Member |
+|**Description:**| Member can set the maximum number of papers for recommendation. |
+|**Trigger:**| User sets the maximum number of papers on the Profile page. |
+|**Preconditions:**| User must have already logged in. |
+|**Post Conditions:**| Papers are shown by filtering.|
+|**Normal Flow:**| 1. User clicks “Profile” button. <br> 2. User sets the maximum number of papers. <br> 3. User can see papers that match her/his filters.|
+|**Alternative Flow:**| User can see papers that match the default filters.|
+|**Exceptions:**| - |
+|**Priority:**| High |
+|**Frequency of Use:**|Every time a user wants to set the maximum number of papers.|
+|**Assumptions:**| User must be registered to the system. <br> User must login to the system with the right password.|
+
+###### _Table 12: SetTheNumberOfPapers_
+
+<br>
+
+|Use-case ID:| UC-012 |
+|------------|--------|
+|**Use-case Name:**| Logout |
+|**Actors:**| Member |
+|**Description:**| Member can logout. |
+|**Trigger:**| User clicks “Logout” button. |
+|**Preconditions:**| User must have already logged in. |
+|**Post Conditions:**| User will be redirected to the login page.|
+|**Normal Flow:**| 1. User clicks on “Logout” button. <br> 2. System shows successful message. <br> 3. System redirects the user to login page.|
+|**Alternative Flow:**| - |
+|**Exceptions:**| - |
+|**Priority:**| High |
+|**Frequency of Use:**|Every time a user wants to logout.|
+|**Assumptions:**| User must be registered to the system. <br> User must login to the system with the right password.|
+
+###### _Table 13: Logout_
