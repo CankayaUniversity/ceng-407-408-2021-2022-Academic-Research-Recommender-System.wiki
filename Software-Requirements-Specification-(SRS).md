@@ -450,3 +450,60 @@ System requires email confirmation when registering.
 |**Assumptions:**| If the non-member doesn’t enter the necessary information, s/he cannot be a member.|
 
 ###### _Table 2: SignUpToTheSystem_
+
+<br>
+
+|Use-case ID:| UC-002 |
+|------------|--------|
+|**Use-case Name:**| Login|
+|**Actors:**| Member|
+|**Description:**| User who completes the registration process, can login to the system. |
+|**Trigger:**| This use case is activated when user enters e-mail and password and clicks Login button.|
+|**Preconditions:**| User must have already registered.|
+|**Post Conditions:**| User logins to the system successfully.|
+|**Normal Flow:**| 1. User clicks on “Login” button. <br> 2. User enters his/her credentials in the are provided for that. <br> 3. System checks if the entered login parameters are valid. <br> 4. System creates a new session for the user.|
+|**Alternative Flow:**| -|
+|**Exceptions:**| If the user provides invalid login information, the system notifies the user and redirects him to login section. |
+|**Priority:**| High|
+|**Frequency of Use:**| Every time a user wants to login.|
+|**Assumptions:**| If the user doesn’t enter the necessary information correctly, s/he cannot login.|
+
+###### _Table 3: LoginToTheSystem_
+
+<br>
+
+|Use-case ID:| UC-003 |
+|------------|--------|
+|**Use-case Name:**| Edit Profile|
+|**Actors:**| Member|
+|**Description:**| Member can change his/her settings such as name, password etc.|
+|**Trigger:**| Member clicks “Profile” button.|
+|**Preconditions:**| User must have already logged in.|
+|**Post Conditions:**| Settings are updated according to selections.|
+|**Normal Flow:**| 1. User clicks “Profile” button. <br> 2. User choose the item that s/he wants to change its settings. <br> 3. User clicks “Change” button. <br> 4. System shows successful message.|
+|**Alternative Flow:**| If a user gives up editing profile, s/he can cancel this process by clicking “Cancel” button.|
+|**Exceptions:**| - |
+|**Priority:**| High|
+|**Frequency of Use:**| Every time a user wants to edit profile.|
+|**Assumptions:**| -|
+
+###### _Table 4: EditProfile_
+
+<br>
+
+|Use-case ID:| UC-004 |
+|------------|--------|
+|**Use-case Name:**| Vote the Papers |
+|**Actors:**| Member|
+|**Description:**| Members can vote the papers.|
+|**Trigger:**| Member clicks stars.|
+|**Preconditions:**| User must have already logged in.|
+|**Post Conditions:**| Stars are updated according to selections.|
+|**Normal Flow:**| 1. User clicks stars. <br> 2. The system finds average star. <br> 3. The system shows new average star.|
+|**Alternative Flow:**| - |
+|**Exceptions:**| - |
+|**Priority:**| Medium |
+|**Frequency of Use:**| Every time a user wants to vote a paper.|
+|**Assumptions:**| -|
+
+###### _Table 5: VoteThePapers_
