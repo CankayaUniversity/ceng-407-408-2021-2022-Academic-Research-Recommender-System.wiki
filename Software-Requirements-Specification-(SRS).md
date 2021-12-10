@@ -233,4 +233,35 @@ _Req032_
 
 The system shall keep the user’s number of papers setting in the database.
 
+### **2.5 General Constraints and Assumptions**
+
+**Constraints**
+
+Python will be to gather and preprocess data. HTML, CSS, JavaScript and React will be used for the front-end part. Java and Spring Boot Framework will be used for the back end. Also, for recommendation system, Python will be used. The pretrained BERT model will be used to express the texts as vectors. Postgres will be used for data storage. Cosine similarity metric will be used to compare texts with each other.
+
+**Assumptions**
+
+The user must have at least one of the devices such as tablet, smartphone, or computer.
+
+User’s device must have an internet connection.
+
+User’s device must have pdf viewer software.
+
+## **3. Overall Description**
+
+### **3.1 Interface Requirements**
+#### **3.1.1 Hardware Interfaces**
+
+A server is required to host the website and store the data in the database. Additionally, both the devices and the server must have access to the internet.
+
+#### **3.1.2 Software Interfaces**
+
+Users cannot see the system's software product, which is the network software between the database and Hypercorrect.
+
+#### **3.1.3 Communication Interfaces**
+
+The server will be connected to the internet through the Wi-Fi or 4G. 
+
+#### **3.1.4 User Interfaces**
+
 
