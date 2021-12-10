@@ -507,3 +507,60 @@ System requires email confirmation when registering.
 |**Assumptions:**| -|
 
 ###### _Table 5: VoteThePapers_
+
+<br>
+
+|Use-case ID:| UC-005 |
+|------------|--------|
+|**Use-case Name:**| Add to Favorites |
+|**Actors:**| Member|
+|**Description:**| Members can add papers the favorites.|
+|**Trigger:**| Member clicks “Add to Favorites” button.|
+|**Preconditions:**| User must have already logged in.|
+|**Post Conditions:**| Papers are added to user’s favorites.|
+|**Normal Flow:**| 1. User clicks “Add to Favorites” button. <br> 2. The system shows successful message.|
+|**Alternative Flow:**| - |
+|**Exceptions:**| - |
+|**Priority:**| Medium |
+|**Frequency of Use:**| Every time a user wants to add paper the favorites.|
+|**Assumptions:**| -|
+
+###### _Table 6: AddTheFavorites_
+
+<br>
+
+|Use-case ID:| UC-006 |
+|------------|--------|
+|**Use-case Name:**| Filter the Papers |
+|**Actors:**| Non-member, Member |
+|**Description:**| Users can filter the papers.|
+|**Trigger:**| User enters the filters s/he wants.|
+|**Preconditions:**| - |
+|**Post Conditions:**| Papers are shown by filtering.|
+|**Normal Flow:**| 1. User enters the filters. <br> 2. User can see papers that match her/his filters.|
+|**Alternative Flow:**| 1. User search with words only. <br> 2. User can see papers that match the default filters. |
+|**Exceptions:**| - |
+|**Priority:**| High |
+|**Frequency of Use:**| Every time a user applies filters.|
+|**Assumptions:**| -|
+
+###### _Table 7: FilterThePapers_
+
+<br>
+
+|Use-case ID:| UC-007 |
+|------------|--------|
+|**Use-case Name:**| Show the Code  |
+|**Actors:**| Non-member, Member |
+|**Description:**| Users can see the code.|
+|**Trigger:**| User clicks “Show the Code” button.|
+|**Preconditions:**| - |
+|**Post Conditions:**| User will be redirected to the GitHub.|
+|**Normal Flow:**| 1. User clicks “Show the Code” button. <br> 2. The system redirects the user to the GitHub link.|
+|**Alternative Flow:**| - |
+|**Exceptions:**| If the link is deleted or there is a problem with the redirect, the system warns the user.  |
+|**Priority:**| High |
+|**Frequency of Use:**| Every time a user wants to see the code.|
+|**Assumptions:**| -|
+
+###### _Table 8: ShowTheCode_
