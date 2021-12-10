@@ -264,4 +264,189 @@ The server will be connected to the internet through the Wi-Fi or 4G.
 
 #### **3.1.4 User Interfaces**
 
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/Home_Page.png" align="center" height="500" width="700"></a>
+###### _Figure 1: Home Page_
+<br>
 
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/Sign_Up.png" align="center" height="500" width="700"></a>
+###### _Figure 2: Sign Up_
+<br>
+
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/Login.png" align="center" height="500" width="700"></a>
+###### _Figure 3: Login_
+<br>
+
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/Profile_Page.png" align="center" height="500" width="700"></a>
+###### _Figure 4: Profile Page_
+<br>
+
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/Home_Page_with_Filters.png" align="center" height="500" width="700"></a>
+###### _Figure 5: Home Page with Filters_
+<br>
+
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/Searching_Page.png" align="center" height="500" width="700"></a>
+###### _Figure 6: Searching Page_
+<br>
+
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/Paper_Detail_Page.png" align="center" height="800" width="700"></a>
+###### _Figure 7: Paper Detail Page_
+<br>
+
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/My_Favorites.png" align="center" height="500" width="700"></a>
+###### _Figure 8: My Favorites Page_
+<br>
+
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/Papers_You_May_Like.png" align="center" height="500" width="700"></a>
+###### _Figure 9: Papers You May Like_
+
+<br>
+
+### **3.2 Detailed Description of Functional Requirements**
+
+<br>
+
+**Sign Up**
+
+Inside the Sign-Up page, the system sends a form containing the information required for users to sign up. This form includes e-mail and password. There are separate labels for each of this information. The user enters her/his e-mail address. In the meantime, the system checks the e-mail address from the database. If this address is not registered in the database, it goes to homepage again but as a member. If this address is registered in the database, the system shows an error message to the user in the form of a message box. This message is as follows “This e-mail address has been used!”. The system checks after the user enters the password. When there is a missing requirement, it issues an error message to the user with a message box. The message reads, "Invalid password, missing requirement.". The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
+
+**Login**
+
+In the Login page, there is 2 different labels for email and password. The user enters her/his e-mail address and password. The system controls if the e-mail address and password match those in the database. If they are matching, the system shows a message box with “Login successful” in it and user can view her/his profile page. If they are not matching for the third time, the system shows a message box with “Did you forget your password?” in it and 2 separate buttons “Yes” and “No”. If the user chooses “No” button, the system turns back the page again. If the user choose “Yes” button, the system assigns new random password to user and sends this password to user’s email address. The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
+
+**Logout**
+
+When the user clicks the “Logout” button, the system shows a message box “Logout Successfully” and the system turn to the home page. The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
+
+**Edit Profile**
+
+In the Profile Page, there are four parts: Notification Preferences, General Details, Recommendation Preferences and Password. If user opens the sending emails, the system saves this choice and enables sending emails about papers that may be interest to the user. If the user clicks the “Change Name” button, the system changes name in the database and shows message box which says, “Name successfully changed.”. If the user clicks the “Change Email” button, the system changes email in the database and shows message box which says, “Email successfully changed.”. If the user clicks the “Change Password” button, the system changes password in the database and shows message box which says, “Password successfully changed.”. If the user changes the recommendation preferences, the system saves them in the database and changes the recommended papers in line with these options. The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
+
+**Receive E-mail**
+
+The system considers the similarities between the user’s interests and the tasks of the papers and send e-mails about current papers. Also, it considers the number and similarity rate desired by the user and applies filtering. Repeats these events as new papers arrive. 
+
+**Show the Related Papers**
+
+In the Paper Detail Page, the system shows to user similar papers with the same contents. The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
+
+**Vote the Papers**
+
+In each paper preview, the system shows the stars which representing the paper voting. If the user is not a member, the system will not allow voting. It shows a message box which says, “Become a member” and if user clicks this text, the system redirects to Sign Up Page. If the user is a member, the system calculates the average vote and rearranges the stars. The system saves new voting result to database. The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
+
+**Show the Papers You May Like**
+
+In the Papers You May Like Page, the system shows the papers that user may like. The similarities between the user’s interests and the tasks of the papers are the main basis. Also, it considers the number and similarity rate desired by the user and applies filtering. It displays the number of papers set by the user. Besides, the system makes recommendations according to the similarity rate determined by the user. Repeats these events as user enters the Papers You May Like Page. The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
+
+**Show the Trending Research**
+
+In the Home Page, the system shows the most clicked papers recently. The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
+
+**Filter the Papers**
+
+In the Home Page, users can apply some filters such as best match or newest, filter by year or filter by GitHub. The system should display users with papers that match these filters and match the words they entered. And then, the system redirects them to the Searching Page. The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
+
+**Add to Favorites**
+
+In each paper preview, there is “Add to Favorites” button. If the user is not a member, the system will not allow to adding favorites. The system redirects non-members to Sign Up Page if they click the add to favorites button. If the user is a member, the system updates the database and add to user’s My Favorites Page. In the My Favorites Page, there is “Delete” button. If the user clicks this button, the system deletes this paper from user’s favorites and updates the database. The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
+
+**Show the Code**
+
+In each paper preview, there is GitHub button. If the user clicks this button, the system redirects user to GitHub page. The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
+
+
+**View PDF**
+
+In each paper preview, there is “View PDF” button. If the user clicks this button, the system redirects user to PDF. The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
+
+<br>
+
+### **3.3 Non-Functional Requirements**
+
+
+**Usability**
+
+Hypercorrect will be evaluated in this part for its readability, learnability, operability and attractiveness. 
+
+_Req033_
+
+The error messages shall include enough explanation. 
+
+_Req034_
+
+There shall be relevance icons of buttons and function of buttons to facilitate to understand of users.
+
+_Req035_
+
+Hypercorrect should work in almost every web browser.
+
+**Reliability**
+
+One of the criteria used to assess quality is reliability. The system must be tested during the development phase to ensure stable software. It must be delivered on schedule and in accordance with the specifications mentioned in this document.
+
+_Req036_
+
+The system should be available always.
+
+_Req037_
+
+System should display informative messages when its components doesn’t work properly.
+
+**Performance**
+
+_Req038_
+
+All the functions should be performed at most 2 seconds.
+
+_Req039_
+
+There will be large amount of information to be handled in database such as profile information and the server will be enough space to handle this occupation.
+
+**Supportability**
+
+Because change is unavoidable in today's environment, these innovations must be built to accommodate any future updates.
+
+_Req040_
+
+Design elements should be documented well.
+
+**Safety**
+
+_Req041_
+
+There should be backup disks for all data, which must be synced on a regular basis to avoid data loss on the database in the event of a disaster.
+
+**Security**
+
+_Req042_
+
+System requires email confirmation when registering.
+
+## **4. Analysis-UML**
+
+### **4.1 Use Case Diagram**
+
+<br>
+
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/use_case_diagram.png" align="center" height="1000" width="800"></a>
+###### _Figure 10: Use-case Diagram_
+
+### **4.2 Use Cases**
+
+<br>
+
+|Use-case ID:| UC-001 |
+|------------|--------|
+|**Use-case Name:**| Sign Up to The System|
+|**Actors:**| Non-Member|
+|**Description:**| Non-members must sign up to the system for being a user.|
+|**Trigger:**| Non-member clicks “Sign Up” button.|
+|**Preconditions:**| User is not a member of system.|
+|**Post Conditions:**| Non-member becomes a member of the system.|
+|**Normal Flow:**| 1. Non-member clicks on “Sign Up” button. <br> 2. Non-members enter her/his necessary information and password for signing up.<br> 3. A confirmation email is sent to the user. <br> 4. User confirms email. <br> 5. A new account is created for the non-member.|
+|**Alternative Flow:**| System checks the necessary information is valid. <br> -If the information is valid, then go to step 3. <br> -If the information is invalid, the system shows the error message and go to step 2 again. <br> System checks the confirmation. <br> -If the mail is confirmed, then go to step 5. <br> -If the mail is not confirmed, the system shows the error message and go to step 2 again.|
+|**Exceptions:**| If the non-member enters invalid or not completed information, the system redirects the non-member to the Sign Up page.|
+|**Priority:**| High|
+|**Frequency of Use:**| Every time a non-member wants to sign up.|
+|**Assumptions:**| If the non-member doesn’t enter the necessary information, s/he cannot be a member.|
+
+###### _Table 2: SignUpToTheSystem_
