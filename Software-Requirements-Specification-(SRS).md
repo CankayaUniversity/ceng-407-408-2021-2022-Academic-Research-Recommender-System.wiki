@@ -40,6 +40,9 @@
 The purpose of this document is to offer a detailed description of the system requirements as well as an overview of the project definition. In the form of diagrams, it depicts the system's restrictions as well as its characteristics. There are both user and machine interfaces. This document serves as a starting point for developing the Hypercorrects initial edition.
 ### **1.2 Scope of This Document**
 The purpose of the “Hypercorrect” is to provide a website that helping people recommend academic paper based on user’s interests. It is able to search papers according to user’s filter. Users will be able to view current and interesting papers in line with their filters and receive e-mails. Also, users may favorite papers and vote for papers. In addition, the software requires an Internet connection to get and display data. All system data is kept in a database that may be accessed over the internet.
+
+<br>
+
 ## **2. General Description**
 ### **2.1 Glossary**
 
@@ -59,6 +62,8 @@ The purpose of the “Hypercorrect” is to provide a website that helping peopl
 |UC                 |Use-case|
 
 ###### _Table 1: Acronyms and Abbreviations_
+
+<br>
 
 ### **2.2 User Characteristics**
 There are three types of users that interact with the system: admin, non-member, member. Each of these three types of users has different use of the system so each of them has their own requirements.
@@ -247,6 +252,8 @@ User’s device must have an internet connection.
 
 User’s device must have pdf viewer software.
 
+<br>
+
 ## **3. Overall Description**
 
 ### **3.1 Interface Requirements**
@@ -358,8 +365,6 @@ In each paper preview, there is GitHub button. If the user clicks this button, t
 
 In each paper preview, there is “View PDF” button. If the user clicks this button, the system redirects user to PDF. The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
 
-<br>
-
 ### **3.3 Non-Functional Requirements**
 
 
@@ -421,6 +426,8 @@ _Req042_
 
 System requires email confirmation when registering.
 
+<br>
+
 ## **4. Analysis-UML**
 
 ### **4.1 Use Case Diagram**
@@ -429,6 +436,8 @@ System requires email confirmation when registering.
 
 <a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/use_case_diagram.png" align="center" height="1000" width="800"></a>
 ###### _Figure 10: Use-case Diagram_
+
+<br>
 
 ### **4.2 Use Cases**
 
@@ -659,3 +668,79 @@ System requires email confirmation when registering.
 |**Assumptions:**| User must be registered to the system. <br> User must login to the system with the right password.|
 
 ###### _Table 13: Logout_
+
+<br>
+
+### **4.3 Functional Modeling (DFD)**
+
+#### **4.3.1 DFD Diagram**
+
+<br>
+
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/dfd_diagram.png" align="center" height="700" width="1200"></a>
+###### _Figure 11: DFD Diagram_
+
+<br>
+
+#### **4.3.2 Data Dictionary**
+
+<br>
+
+| Access | Type | Name | Description |
+|--------|------|------|-------------|
+|private |string|userName|User's name.|
+|private |string|mailAddress|User’s mail address.|
+|private |string|password|User’s password.|
+|private |int	|userID	|User’s unique ID.|
+|private |string|role	|User’s role. (Admin, member)|
+|private |int	|paperNumber|User’s filter for recommendation.|
+|private |double|similarityRate	|User’s filter for recommendation.|
+
+###### _Table 14: User_
+
+<br>
+
+| Access | Type | Name | Description |
+|--------|------|------|-------------|
+|private |string|paperTitle|Papers’s title.|
+|private |string|paperAuthors|Paper’s authors.|
+|private |date  |paperDate|Paper’s publish date.|
+|private |int	|paperID|Paper’s unique ID.|
+|private |string|GithubLink|Paper’s GitHub link.|
+|private |string|paperPDF|Paper’s PDF link.|
+|private |double|starRate|Paper’s rate.|
+|private |string|paperAbstract|Paper’s abstract.|
+|private |int	|viewCounter|Paper’s click counter.|
+|private |int array|task_types|Connects task and paper.|
+
+###### _Table 15: Paper_
+
+<br>
+
+| Access | Type | Name | Description |
+|--------|------|------|-------------|
+|private |int   |taskID|Task’s unique ID.|
+|private |string|taskName|Task’s name.|
+|private |string|description|Task’s description.|
+|private |int   |areaType|Connects task and area.|
+
+###### _Table 16: Task_
+
+<br>
+
+| Access | Type | Name | Description |
+|--------|------|------|-------------|
+|private |int   |areaID|Area’s unique ID.|
+|private |string|areaName|Area’s name.|
+
+###### _Table 17: Area_
+
+<br>
+
+## **REFERENCES**
+
+**[1]** “Software Requirements Specification Prepared by BlueQuotersfor the project QuoteShot”, [Online]. Available: [https://senior.ceng.metu.edu.tr/2016/bluequoters/docs/BlueQuoters-SRS.pdf](https://senior.ceng.metu.edu.tr/2016/bluequoters/docs/BlueQuoters-SRS.pdf)
+
+**[2]** “Use Case Diagrams (Register & Login)” [Online]. Available: [https://sites.google.com/site/louismccallapcp/home/development/use-cases/use-case%20diagram](https://sites.google.com/site/louismccallapcp/home/development/use-cases/use-case%20diagram)
+
+**[3]** “Data flow diagram of a system” [Online]. Available: [https://www.researchgate.net/figure/Data-flow-diagram-of-a-system-login-and-registration-feature_fig17_262014927](https://www.researchgate.net/figure/Data-flow-diagram-of-a-system-login-and-registration-feature_fig17_262014927)
