@@ -173,7 +173,9 @@ Client-server architecture is appropriate for our system because it is a web-bas
 
 • **filterPapers:** This function is called when a member searches by applying filter. 
 
-• **addFavorites:** This function is called when a member hits “Add to Favorites” button.
+• **showInterestingPapers:** This function is called when a member hits “Papers You May Like” button.
+
+• **receiveEmail:** This function is called when a new paper is found that might be of interest to the member.
 
 <br>
 
