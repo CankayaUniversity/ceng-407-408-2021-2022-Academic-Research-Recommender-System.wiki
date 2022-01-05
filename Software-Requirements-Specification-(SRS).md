@@ -50,16 +50,13 @@ The purpose of the “Hypercorrect” is to provide a website that helping peopl
 |---------------------|-----------|
 |PR                   |Paper recommendation aims to recommend new articles or classical articles that match researchers' interests.|
 |API                  |An Application Programming Interface is a set of definitions created for a software to use its functions defined in another software. API; It can be used for web application, operating system, database, hardware or software library.|
-|Java                   |Java is an open-source, object-oriented, ground-independent, high-throughput, multi-functional, high-level, step-by-step language.|
-|JavaScript                   |JavaScript is a dynamic programming language that is widely used in web browsers.|
-|React                   |React is an open-source JavaScript library for creating user interfaces.|
 |BERT                 |Bidirectional Encoder Representations from Transformers (BERT) is a transformer-based machine learning technique for natural language processing (NLP) pre-training developed by Google.|
-|Postgres                   |PostgreSQL or Postgres is a free and open source, SQL supported relational database management system.|
+|RS                   |A recommender system or a recommendation system is a subclass of information filtering system that seeks to predict the “rating” or “preference” a user would give to an item.|
 |HTML                  |The HyperText Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser. It can be assisted by technologies such as CSS and JavaScript.|
 |CSS                   |Cascading Style Sheets (CSS) is a style sheet language used for describing the presentation of a document written in a markup language such as HTML.|
-|Spring Framework                   |The Spring Framework is an application framework and inversion of control container for the Java platform.|
-|Python                   |Python is interpreted high-level general-purpose programming language.|
-|UC                 |Use-case|
+|SQL                 |Structured Query Language (SQL) is a standardized programming language that’s used to manage relational databases and perform various operations on the data in them.|
+|UC                |Use Case (UC) is a software and system engineering term that describes how a user uses a system to accomplish a particular goal. A use case acts as a software modeling technique that defines the features to be implemented and the resolution of any errors that may be encountered.|
+|UML                |The Unified Modeling Language (UML) is a general-purpose, developmental, modeling language in the field of software engineering that is intended to provide a standard way to visualize the design of a system.|
 
 ###### _Table 1: Acronyms and Abbreviations_
 
