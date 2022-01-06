@@ -118,11 +118,10 @@ Client-server architecture is appropriate for our system because it is a web-bas
 ###### _Figure 4: Login Class_
 
 #### **3.2.1.1 Functions**
-• **isRegistered:** When a user clicks the register button on the registration page, this function is invoked.
 
 • **isSuccessful:** This function is called when a user attempts to log in but the system only allows registered users to do so.
 
-• **LoginToSystem:** This function is called when a user wants to log in. This function calls isRegistered, mailApproved, isSuccesful if all of them is true user can log in to the system.
+• **LoginToSystem:** This function is called when a user wants to log in. This function calls isSuccesful and mailApproved if all of them is true user can log in to the system.
 
 <br>
 
@@ -191,9 +190,9 @@ Client-server architecture is appropriate for our system because it is a web-bas
 
 • **changeName:** This function is called when a user hits “Change Name” button.
 
-• **changePaperNumber:** This function is called when a user changes her/his Paper Number filter.
+• **changeNumberOfPaper:** This function is called when a user changes her/his Paper Number filter.
 
-• **changePaperNumber:** This function is called when a user changes her/his Similarity Rate filter.
+• **changeSimilarityRate:** This function is called when a user changes her/his Similarity Rate filter.
 
 <br>
 
@@ -228,23 +227,25 @@ Client-server architecture is appropriate for our system because it is a web-bas
 • **similarityRate:** This is the filter of user for recommendation. It represents the similarity ratio between papers and user interests.
 
 #### **3.2.6.2 Functions**
-• **getRegister:** This function is called when user hits “Sign Up” button in Sign Up Page.
+• **addRegister:** This function is called when user hits “Sign Up” button in Sign Up Page.
 
-• **setRegister:** This function is called when user hits the “Sign Up” button and fill out the form in the Sign-Up Page. 
+• **Register:** This function is called when user hits the “Sign Up” button and fill out the form in the Sign-Up Page. 
 
 • **similarityRateInfo:** This function is called when user apply similarity rate filter.
 
-• **paperNumberInfo:** This function is called when user apply paper number filter.
+• **setNumberOfRecommendedPaper:** This function is called when user apply paper number filter.
 
 • **favoritedPapers:** This function is called when user add a paper to her/his favorites.
 
-• **getPapers:** This function is called when a user hits the “Search” button in the Home Page.
+• **searchPapers:** This function is called when a user hits the “Search” button in the Home Page.
 
-• **papersInfo:** This function is called when a new paper is added to the database.
+• **addPaper:** This function is not accessible by system users. This function is used by an auxiliary system that adds papers to be stored in the system.
 
-• **memberInfo:** This function is called when a non-member fill out the form in the “Sign Up” page and approve the e-mail.
+• **getMemberInfo:** This function is called when a non-member fill out the form in the “Sign Up” page and become a member.
 
-• **votingResult:** This function is called when a member votes a paper.
+• **setVote:** This function is called when a member votes a paper.
+
+• **getAverageVote:** This function is called in order to get average stars of the paper.
 
 <br>
 
