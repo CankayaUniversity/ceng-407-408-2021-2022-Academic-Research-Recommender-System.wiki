@@ -12,3 +12,4 @@ Welcome to the ceng-407-408-2021-2022-Academic-Research-Recommender-System wiki!
 * [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/wiki/Software-Requirements-Specification-(SRS))
 * [Project Webpage](https://basak98.wixsite.com/project-webpage)
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/wiki/Software-Design-Document-(SDD))
+* [Project Report (CENG 407)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/Documents/Project_Report_407.pdf)
