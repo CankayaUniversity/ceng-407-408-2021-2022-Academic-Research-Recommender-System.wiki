@@ -14,3 +14,4 @@ Welcome to the ceng-407-408-2021-2022-Academic-Research-Recommender-System wiki!
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/wiki/Software-Design-Document-(SDD))
 * [Project Report (CENG 407)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/Documents/Project_Report_407.pdf)
 * [Project Presentation (CENG 407)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/Documents/CENG407_Presentation.pptx)
+* [Test Plan (CENG 408)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/wiki/Test-Plan)
