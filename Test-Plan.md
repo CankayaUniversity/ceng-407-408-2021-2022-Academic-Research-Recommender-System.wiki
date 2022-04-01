@@ -79,6 +79,7 @@ Test plan initial creation
 
 
 
+
 ## **1.	Introduction**
 ### **1.1 Version Control**
 
@@ -267,7 +268,13 @@ FOTO KONULMUŞ
 ### **7.40 NMO.FP.05**
 ### **7.41 NMO.SC.01**
 ### **7.42 NMO.VP.01**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_42.PNG" align="center"></a>
+<br>
+
+
 ### **7.43 NMO.SRP.01**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_43.PNG" align="center"></a>
+<br>
 
 
 
