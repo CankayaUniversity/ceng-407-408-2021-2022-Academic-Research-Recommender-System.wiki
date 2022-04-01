@@ -396,7 +396,7 @@ FOTO KONULMUŞ
 
 
 ### **7.43 NMO.SRP.01**
-<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_43.PNG" align="center"></a>
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_43.png" align="center"></a>
 <br>
 
 
