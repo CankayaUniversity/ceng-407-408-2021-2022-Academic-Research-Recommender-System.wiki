@@ -128,8 +128,10 @@ Describe under what conditions the testing of the product is considered successf
 ## **5. REFERENCES**
 [1] 	Group08_SRS, March 31, 2022
 https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/wiki/Software-Requirements-Specification-(SRS)
+
 [2] 	Group08_SDD, March 31, 2022
 https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/wiki/Software-Design-Document-(SDD)
+
 [3] 	Group08_ProjectReport, March 31, 2022 
 https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/Documents/Project_Report_407.pdf
 
@@ -143,32 +145,42 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Re
 ##### **6.1.1.1	Login (MO.LG)**
 When the "Login" button is pressed, the user who completes the registration process can log in to the system.
 
+
 ##### **6.1.1.2	Filter The Papers (MO.FP)**
 Members can filter papers using buttons.
+
 
 ##### **6.1.1.3	Edit Profile (MO.EP)**
 Members can change name, password etc. settings by pressing the "Save Changes" button.
 
+
 ##### **6.1.1.4	Vote The Papers (MO.VTP)**
 Members can vote the papers using the star icons.
+
 
 ##### **6.1.1.5	Add To Favorite (MO.AF)**
 Members can add papers to their favorites, using the "Add to Favorites" button.
 
+
 ##### **6.1.1.6	Show The Code (MO.SC)**
 Members can see the code using the "GitHub" button.
+
 
 ##### **6.1.1.7	View PDF (MO.VP)**
 Members can see the PDF using the "View PDF" button.
 
+
 ##### **6.1.1.8	Receive E-mail (MO.RE))**
 Members can receive e-mail about the recommended papers.
+
 
 ##### **6.1.1.9	 Set The Similarity Rate (MO.SSR)**
 Members can set the similarity rate from the recommendation threshold part in the Profile Page by pressing the "Save Changes" button.
 
+
 ##### **6.1.1.10 Set The Number Of Papers (MO.STP)**
 Members can set the number of papers from the maximum number of papers part in the Profile Page by pressing the "Save Changes" button.
+
 
 ##### **6.1.1.11 Show The Papers You May Like (MO.SPL)**
 Members can see the papers that recommended to them by clicking the "Recommend Me" button.
@@ -180,6 +192,7 @@ Members can see the related papers on the Paper Detail Page.
 
 ##### **6.1.1.13 Show The My Favorites (MO.SMF)**
 Members can see the papers that they have previously favorited by clicking the "Favorites" button.
+
 
 #### **6.1.2 Test Cases**
 Here list all the related test cases for this feature
