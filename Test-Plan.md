@@ -196,7 +196,7 @@ Non-members who press the "Register" button after entering the necessary informa
 #### **6.2.1.2	Filter The Papers (NMO.FP)**
 Non-members can filter papers using buttons.
 
-#### ***6.2.1.3	  Show The Code (NMO.SC)*
+#### **6.2.1.3	  Show The Code (NMO.SC)**
 Non-members can see the code using the "GitHub" button.
 
 #### **6.2.1.4	View PDF (NMO.VP) **
