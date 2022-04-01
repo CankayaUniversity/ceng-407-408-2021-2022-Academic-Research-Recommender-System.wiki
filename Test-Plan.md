@@ -227,22 +227,73 @@ FOTO KONULMUŞ
 ## **7.	Detailed Test Cases**
 
 ### **7.1 MO.LG.01**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_1.PNG" align="center"></a>
+<br>
+
 ### **7.2 MO.LG.02**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_2.PNG" align="center"></a>
+<br>
+
 ### **7.3 MO.LG.03**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_3.PNG" align="center"></a>
+<br>
+
 ### **7.4 MO.LG.04**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_4.PNG" align="center"></a>
+<br>
+
 ### **7.5 MO.LG.05**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_5.PNG" align="center"></a>
+<br>
+
 ### **7.6 MO.LG.06**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_6.PNG" align="center"></a>
+<br>
+
 ### **7.7 MO.FP.01**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_7.PNG" align="center"></a>
+<br>
+
 ### **7.8 MO.FP.02**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_8.PNG" align="center"></a>
+<br>
+
 ### **7.9 MO.FP.03**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_9.PNG" align="center"></a>
+<br>
+
 ### **7.10 MO.FP.04**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_10.PNG" align="center"></a>
+<br>
+
 ### **7.11 MO.FP.05**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_11.PNG" align="center"></a>
+<br>
+
 ### **7.12 MO.EP.01**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_12.PNG" align="center"></a>
+<br>
+
 ### **7.13 MO.EP.02**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_13.PNG" align="center"></a>
+<br>
+
 ### **7.14 MO.EP.03**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_14.PNG" align="center"></a>
+<br>
+
 ### **7.15 MO.EP.04**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_15.PNG" align="center"></a>
+<br>
+
 ### **7.16 MO.EP.05**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_16.PNG" align="center"></a>
+<br>
+
 ### **7.17 MO.EP.06**
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_17.PNG" align="center"></a>
+<br>
+
 ### **7.18 MO.VTP.01**
 <a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_18.PNG" align="center"></a>
 <br>
