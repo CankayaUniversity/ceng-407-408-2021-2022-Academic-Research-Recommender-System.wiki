@@ -8,6 +8,7 @@ Test plan initial creation
 >>> #### **Berkan Taha ÖZDEMİR - 201811402**
 >>> #### **Ceren AKKUŞ - 201711401**
 #### Date: 01/04/2022
+#### _Advisor: Assist. Prof. Dr. Uğur SOPAOĞLU_ 
 
 ***
 
@@ -20,10 +21,10 @@ Test plan initial creation
 **2. FEATURES TO BE TESTED**
 > #### **2.1 Login(LG)**
 > #### **2.2 Add User(AU)**	
-**3. FEATURES NOT TO BE TESTED**	
+**3. FEATURES NOT TO BE TESTED**<br/>	
 **4. ITEM PASS/FAIL CRITERIA**	
 > #### **4.1 Exit Criteria**
-**5. REFERENCES**
+**5. REFERENCES**<br/>
 **6. TEST DESIGN SPECIFICATIONS**
 > #### **6.1 Login**
 >> #### **6.1.1 Subfeatures to be tested**
