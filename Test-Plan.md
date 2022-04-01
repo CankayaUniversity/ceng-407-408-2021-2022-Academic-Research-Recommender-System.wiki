@@ -158,7 +158,7 @@ Members can add papers to their favorites, using the "Add to Favorites" button.
 ##### **6.1.1.6	Show The Code (MO.SC)**
 Members can see the code using the "GitHub" button.
 
-##### **6.1.1.7	View PDF (MO.VP) **
+##### **6.1.1.7	View PDF (MO.VP)**
 Members can see the PDF using the "View PDF" button.
 
 ##### **6.1.1.8	Receive E-mail (MO.RE))**
