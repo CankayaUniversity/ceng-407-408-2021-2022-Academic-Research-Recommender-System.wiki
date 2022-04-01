@@ -315,7 +315,7 @@ FOTO KONULMUŞ
 <br>
 
 ### **7.23 MO.RE.02**
-<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_23.PNG" align="center"></a>
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_23n.PNG" align="center"></a>
 <br>
 
 ### **7.24 MO.SSR.01**
