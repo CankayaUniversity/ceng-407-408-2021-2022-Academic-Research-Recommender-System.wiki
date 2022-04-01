@@ -54,8 +54,8 @@ Test plan initial creation
 > #### **7.19 MO.AF.01**
 > #### **7.20 MO.SC.01**
 > #### **7.21 MO.VP.01**
-> #### **7.22 MO.RE.01** burada bi hata var sanki
-> #### **7.23 MO.EP.02**
+> #### **7.22 MO.RE.01**
+> #### **7.23 MO.RE.02**
 > #### **7.24 MO.SSR.01**
 > #### **7.25 MO.SSR.02**
 > #### **7.26 MO.SSR.03**
@@ -246,8 +246,8 @@ FOTO KONULMUŞ
 ### **7.19 MO.AF.01**
 ### **7.20 MO.SC.01**
 ### **7.21 MO.VP.01**
-### **7.22 MO.RE.01** burada bi hata var sanki
-### **7.23 MO.EP.02**
+### **7.22 MO.RE.01**
+### **7.23 MO.RE.02**
 ### **7.24 MO.SSR.01**
 ### **7.25 MO.SSR.02**
 ### **7.26 MO.SSR.03**
