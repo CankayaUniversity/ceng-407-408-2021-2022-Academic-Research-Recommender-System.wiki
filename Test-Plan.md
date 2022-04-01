@@ -85,8 +85,7 @@ Test plan initial creation
 |Version No |Description of Changes|Date|
 |----------|-----------|---------|
 |1.0                   |First Version| April 1,2022|
-|                      |              |             |
-|                      |              |             |
+
 ### **1.2 Overview**
 The SRS document's use case for Hypercorrect: Academic Research Recommendation System’s users, namely member, non-member and admin will be tested.
 
