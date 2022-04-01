@@ -1,4 +1,3 @@
-Test plan initial creation
 
 ## **Test Plan**
 > ## **Academic Research Recommender System**
