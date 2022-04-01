@@ -199,7 +199,7 @@ Non-members can filter papers using buttons.
 #### **6.2.1.3	  Show The Code (NMO.SC)**
 Non-members can see the code using the "GitHub" button.
 
-#### **6.2.1.4	View PDF (NMO.VP) **
+#### **6.2.1.4	View PDF (NMO.VP)**
 Non-members can see the PDF using the "View PDF" button.
 
 #### **6.2.1.5 Show The Related Papers (MO.SRP)**
