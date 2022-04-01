@@ -198,7 +198,11 @@ Members can see the papers that they have previously favorited by clicking the "
 #### **6.1.2 Test Cases**
 Here list all the related test cases for this feature
 
-FOTO KONULMUŞ
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/Test_Cases_1.png" align="center"></a>
+<br>
+
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/Test_Cases_2.png" align="center"></a>
+<br>
 
 ### **6.2 Non-Member Operations**
 
@@ -222,7 +226,8 @@ Members can see the related papers on the Paper Detail Page.
 #### **6.2.2 Test Cases**
 Here list all the related test cases for this feature
 
-FOTO KONULMUŞ
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/Test_Cases_3.png" align="center"></a>
+<br>
  
 ## **7.	Detailed Test Cases**
 
