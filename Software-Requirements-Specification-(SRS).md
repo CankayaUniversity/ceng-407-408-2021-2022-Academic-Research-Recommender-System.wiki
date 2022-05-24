@@ -347,7 +347,7 @@ In the Home Page, the system shows the most clicked papers recently. The system 
 
 **Filter the Papers**
 
-In the Home Page, users can apply filter by year. The system should display users with papers that match these filters and match the words they entered. And then, the system redirects them to the Searching Page. The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
+In the Searching Page, users can apply filter by year. The system should display users with papers that match these filters and match the words they entered. And then, the system redirects them to the Searching Page. The system performs all control operations within 2 seconds at most. A possible systemic error etc. In case of malfunctions, an error message is broadcast by the system and the user is directed to the homepage within 2 seconds. If the reason for this failure is internet outage, the system sends a warning message to the user, "Check your internet connection".
 
 **Add to Favorites**
 
