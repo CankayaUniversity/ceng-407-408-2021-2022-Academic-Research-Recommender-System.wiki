@@ -195,6 +195,10 @@ Members can see the related papers on the Paper Detail Page.
 Members can see the papers that they have previously favorited by clicking the "Favorites" button.
 
 
+##### **6.1.1.14 Show Trending Research on Home Page (MO.STR)**
+Members can review trending articles on the home page.
+
+
 #### **6.1.2 Test Cases**
 Here list all the related test cases for this feature
 
@@ -222,6 +226,9 @@ Non-members can see the PDF using the "View PDF" button.
 
 #### **6.2.1.5 Show The Related Papers (MO.SRP)**
 Members can see the related papers on the Paper Detail Page.
+
+#### **6.2.1.6 Show Trending Research on Home Page (NMO.STR)**
+Members can review trending articles on the home page.
 
 #### **6.2.2 Test Cases**
 Here list all the related test cases for this feature
@@ -261,18 +268,6 @@ Here list all the related test cases for this feature
 
 ### **7.8 MO.FP.02**
 <a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_8.png" align="center"></a>
-<br>
-
-### **7.9 MO.FP.03**
-<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_9.png" align="center"></a>
-<br>
-
-### **7.10 MO.FP.04**
-<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_10.png" align="center"></a>
-<br>
-
-### **7.11 MO.FP.05**
-<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_11.png" align="center"></a>
 <br>
 
 ### **7.12 MO.EP.01**
@@ -359,6 +354,11 @@ Here list all the related test cases for this feature
 <a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_32.PNG" align="center"></a>
 <br>
 
+### **7.33 MO.STR.01**
+
+
+
+
 ### **7.33 NMO.SU.01**
 <a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_33.PNG" align="center"></a>
 <br>
@@ -379,18 +379,6 @@ Here list all the related test cases for this feature
 <a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_37.PNG" align="center"></a>
 <br>
 
-### **7.38 NMO.FP.03**
-<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_38.PNG" align="center"></a>
-<br>
-
-### **7.39 NMO.FP.04**
-<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_39.PNG" align="center"></a>
-<br>
-
-### **7.40 NMO.FP.05**
-<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_40.PNG" align="center"></a>
-<br>
-
 ### **7.41 NMO.SC.01**
 <a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_41.PNG" align="center"></a>
 <br>
@@ -399,7 +387,12 @@ Here list all the related test cases for this feature
 <a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_42.PNG" align="center"></a>
 <br>
 
-
 ### **7.43 NMO.SRP.01**
 <a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/7_43.png" align="center"></a>
 <br>
+
+### **7.44 NMO.STR.01**
+
+
+
+## **8.	Test Results**
