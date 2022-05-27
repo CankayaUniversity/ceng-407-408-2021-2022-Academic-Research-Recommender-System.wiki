@@ -202,11 +202,17 @@ Members can review trending articles on the home page.
 #### **6.1.2 Test Cases**
 Here list all the related test cases for this feature
 
-<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/Test_Cases_1.png" align="center"></a>
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/NEW1.PNG" align="center"></a>
+<br>
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/NEW2.PNG" align="center"></a>
+<br>
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/NEW3.PNG" align="center"></a>
+<br>
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/NEW4.PNG" align="center"></a>
+<br>
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/NEW5.PNG" align="center"></a>
 <br>
 
-<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/wiki_images/testplan_images/Test_Cases_2.png" align="center"></a>
-<br>
 
 ### **6.2 Non-Member Operations**
 
