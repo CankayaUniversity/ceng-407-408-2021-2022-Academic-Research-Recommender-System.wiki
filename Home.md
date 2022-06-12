@@ -16,7 +16,7 @@ Welcome to the ceng-407-408-2021-2022-Academic-Research-Recommender-System wiki!
 * [Project Presentation (CENG 407)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/Documents/CENG407_Presentation.pptx)
 * [Test Plan & Results (CENG 408)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/wiki/Test-Plan-&-Results)
 * [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/wiki/User-Manual)
-* [Project Report (CENG 408)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/wiki/Project-Report-(CENG-408))
+* [Project Report (CENG 408)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/blob/main/Documents/Project_Report_408.pdf)
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/wiki/Project-Poster)
 * [Project Demo Video](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/wiki/Project-Demo-Video)
 * [Project Presentation (CENG 408)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Academic-Research-Recommender-System/wiki/Project-Presentation-(CENG-408))
